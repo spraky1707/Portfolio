@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G. Prawin Krishnan — ML, Agentic AI &amp; Python Backend Portfolio</title>
+  <meta name="description" content="Interactive portfolio of G. Prawin Krishnan — Pre-final-year CSE student, Python Backend Intern, and builder of Kappan AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#intro" class="brand" data-go-page="0" aria-label="G. Prawin Krishnan Home">
+        <span class="brand-badge">PK</span>
+        <span class="brand-text">G. Prawin Krishnan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#intro" class="nav-link active" data-go-page="0">Overview</a>
+        <a href="#flagship" class="nav-link" data-go-page="1">Kappan AI</a>
+        <a href="#projects" class="nav-link" data-go-page="2">Projects</a>
+        <a href="#skills" class="nav-link" data-go-page="3">Skills</a>
+        <a href="#experience" class="nav-link" data-go-page="4">Experience</a>
+        <a href="#achievements" class="nav-link" data-go-page="5">Achievements</a>
+        <a href="#contact" class="nav-link" data-go-page="6">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn cmd-trigger" id="openCmdBtn" type="button" title="Quick Jump (Ctrl+K)" aria-label="Open quick command palette">
+          <span class="mono">⌘K</span>
+        </button>
+        <button class="icon-btn" id="printBtn" type="button" title="Print / Save as PDF" aria-label="Print resume view">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" title="Toggle Dark/Light Theme" aria-label="Toggle theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="page-progress-track" aria-hidden="true">
+      <div class="page-progress-fill" id="pageProgressFill"></div>
+    </div>
+  </header>
+
+  <main class="pages-viewport" id="pagesViewport">
+    <!-- View 1: Hero / Overview -->
+    <section class="page-slide active container" id="intro" data-page="0" data-title="Overview">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Pre-final-year B.E. CSE (2024–2028) • Open to Software &amp; ML Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">G. Prawin Krishnan</span>.
+          </h1>
+
+          <!-- Interactive Role Switcher -->
+          <div class="role-switcher" role="tablist" aria-label="Focus area">
+            <!-- Populated by app.js -->
+          </div>
+
+          <p class="hero-headline" id="roleHeadline"></p>
+          <p class="hero-summary" id="heroSummary"></p>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Salem, Tamil Nadu
+            </span>
+            <span class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Sona College of Technology • CGPA 7.11 / 10
+            </span>
+          </div>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" data-go-page="1">
+              <span>Explore Kappan AI</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>prawinkrish1705@gmail.com</span>
+            </button>
+            <button type="button" class="btn btn-ghost social-link-btn" data-network="linkedin">LinkedIn</button>
+            <button type="button" class="btn btn-ghost social-link-btn" data-network="github">GitHub</button>
+          </div>
+        </div>
+
+        <!-- Quick KPI Telemetry Card -->
+        <aside class="hero-card" aria-label="Portfolio highlights">
+          <div class="card-header-bar">
+            <span class="mono muted">// PROFILE_SNAPSHOT</span>
+            <span class="tag-live">ACTIVE BUILDER</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-num">11</span>
+              <span class="stat-label">AI, Full-Stack &amp; Hybrid Projects</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">5</span>
+              <span class="stat-label">Languages in Kappan AI Core</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">6</span>
+              <span class="stat-label">Verified Certifications</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">370+</span>
+              <span class="stat-label">Students Led in Club Events</span>
+            </div>
+          </div>
+          <div class="snapshot-footer">
+            <div class="mini-stack-label mono">CORE STACK</div>
+            <div class="mini-pills">
+              <span>Python</span>
+              <span>Django / Flask</span>
+              <span>scikit-learn</span>
+              <span>RAG / pgvector</span>
+              <span>VGG-16</span>
+              <span>SQL</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- View 2: Flagship Project Interactive Explorer: Kappan AI -->
+    <section class="page-slide container" id="flagship" data-page="1" data-title="Kappan AI">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">01 / FLAGSHIP ARCHITECTURE</span>
+          <h2 class="section-title">Kappan AI: Agricultural Advisory Platform</h2>
+          <p class="section-subtitle">
+            Voice-first and chat-first advisory platform for smallholder farmers — separating deterministic ML tools from generative reasoning and enforcing governance checks before delivery.
+          </p>
+        </div>
+        <div class="tech-stack-row" id="kappanTechRow"></div>
+      </div>
+
+      <div class="flagship-grid">
+        <!-- Interactive 5-Layer Architecture Explorer -->
+        <div class="panel architecture-panel">
+          <div class="panel-header">
+            <h3>Interactive 5-Layer Multi-Agent Core</h3>
+            <span class="hint mono">Click any layer to inspect</span>
+          </div>
+          <div class="pipeline-steps" id="pipelineSteps">
+            <!-- Populated by app.js -->
+          </div>
+          <div class="pipeline-detail" id="pipelineDetail" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <!-- Interactive 5-Language Reachability Simulator -->
+        <div class="panel language-panel">
+          <div class="panel-header">
+            <h3>5-Language Farmer Channel Simulator</h3>
+            <span class="hint mono">IVR • WhatsApp • Telegram</span>
+          </div>
+          <div class="lang-tabs" id="langTabs" role="tablist">
+            <!-- Populated by app.js -->
+          </div>
+          <div class="chat-sim" id="chatSim">
+            <!-- Populated by app.js -->
+          </div>
+          <ul class="flagship-bullets" id="flagshipBullets">
+            <!-- Populated by app.js -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 3: Projects Explorer -->
+    <section class="page-slide container" id="projects" data-page="2" data-title="Projects">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">02 / ENGINEERING PORTFOLIO</span>
+          <h2 class="section-title">Projects &amp; Academic Builds</h2>
+          <p class="section-subtitle">
+            Filter by architecture domain, search by keyword, or click any project card to inspect details.
+          </p>
+        </div>
+      </div>
+
+      <div class="projects-toolbar">
+        <div class="filter-pills" id="projectFilters" role="tablist" aria-label="Project categories">
+          <button type="button" class="filter-pill active" data-filter="all">All (11)</button>
+          <button type="button" class="filter-pill" data-filter="agentic">Agentic AI &amp; ML</button>
+          <button type="button" class="filter-pill" data-filter="fullstack">Full Stack &amp; SQL</button>
+          <button type="button" class="filter-pill" data-filter="hybrid">Hybrid / Hardware</button>
+          <button type="button" class="filter-pill" data-filter="backend">Backend</button>
+        </div>
+
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="projectSearch" placeholder="Search projects or tech (e.g. SQL, Hybrid, RAG)..." aria-label="Search projects" />
+          <button type="button" class="clear-search" id="clearSearchBtn" hidden aria-label="Clear search">×</button>
+        </div>
+      </div>
+
+      <div id="activeSkillBanner" class="active-skill-banner" hidden>
+        <span>Filtering projects using skill: <strong id="activeSkillName"></strong></span>
+        <button type="button" id="clearSkillFilter" class="btn-link">Reset filter</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- View 4: Interactive Technical Skills & Coursework -->
+    <section class="page-slide container" id="skills" data-page="3" data-title="Skills">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">03 / TECHNICAL STACK</span>
+          <h2 class="section-title">Skills &amp; CS Foundations</h2>
+          <p class="section-subtitle">
+            Click any skill chip to see where it is used and jump to matching projects.
+          </p>
+        </div>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-matrix" id="skillsMatrix">
+          <!-- Populated by app.js -->
+        </div>
+
+        <aside class="panel skill-inspector" id="skillInspector">
+          <div class="panel-header">
+            <h3>Skill Context</h3>
+            <span class="mono muted">INTERACTIVE</span>
+          </div>
+          <div id="skillDetailBody">
+            <p class="muted">Select any skill chip on the left to view usage details and filter related projects.</p>
+          </div>
+          <hr class="divider" />
+          <h4>Relevant Coursework</h4>
+          <p class="muted small">B.E. CSE • Sona College of Technology (Anna University)</p>
+          <div class="coursework-chips" id="courseworkChips"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- View 5: Experience, Education & Certifications -->
+    <section class="page-slide container" id="experience" data-page="4" data-title="Experience">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">04 / EXPERIENCE &amp; CREDENTIALS</span>
+          <h2 class="section-title">Internship, Education &amp; Certifications</h2>
+        </div>
+      </div>
+
+      <div class="exp-edu-grid">
+        <div class="panel timeline-panel">
+          <h3>Experience &amp; Education</h3>
+          <div class="timeline" id="timelineList">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="panel certs-panel">
+          <div class="panel-header">
+            <h3>Certifications (6)</h3>
+            <div class="cert-filters" id="certFilters">
+              <button type="button" class="mini-filter active" data-cert="All">All</button>
+              <button type="button" class="mini-filter" data-cert="NPTEL">NPTEL</button>
+              <button type="button" class="mini-filter" data-cert="NASSCOM">NASSCOM</button>
+            </div>
+          </div>
+          <div class="certs-list" id="certsList">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 6: Achievements, Hackathons, Speaking & Leadership -->
+    <section class="page-slide container" id="achievements" data-page="5" data-title="Achievements">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">05 / RECOGNITION &amp; LEADERSHIP</span>
+          <h2 class="section-title">Hackathons, Prizes, Speaking &amp; Clubs</h2>
+          <p class="section-subtitle">
+            Switch tabs to explore competitive wins, public speaking topics, and student club leadership.
+          </p>
+        </div>
+      </div>
+
+      <div class="achievement-tabs" role="tablist" aria-label="Achievement categories">
+        <button type="button" class="ach-tab active" data-ach="prizes">Competitions &amp; Prizes (4)</button>
+        <button type="button" class="ach-tab" data-ach="hackathons">Hackathons &amp; Expos (4)</button>
+        <button type="button" class="ach-tab" data-ach="speeches">Public Speaking (5)</button>
+        <button type="button" class="ach-tab" data-ach="leadership">Leadership (2)</button>
+      </div>
+
+      <div class="achievements-stage" id="achievementsStage">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- View 7: Contact Section -->
+    <section class="page-slide container" id="contact" data-page="6" data-title="Contact">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker mono">06 / GET IN TOUCH</span>
+          <h2 class="section-title">Let's Build Something Meaningful</h2>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-info">
+          <p style="margin-top:0;">
+            Seeking software engineering or ML engineering opportunities to apply Python backend development, SQL systems, and applied AI skills to real-world problems.
+          </p>
+          <div class="contact-methods">
+            <div class="contact-row">
+              <span class="mono muted">EMAIL</span>
+              <button type="button" class="copy-inline" data-copy="prawinkrish1705@gmail.com">
+                prawinkrish1705@gmail.com <span class="copy-tag">Copy</span>
+              </button>
+            </div>
+            <div class="contact-row">
+              <span class="mono muted">PHONE</span>
+              <button type="button" class="copy-inline" data-copy="+91 9345809191">
+                +91 9345809191 <span class="copy-tag">Copy</span>
+              </button>
+            </div>
+            <div class="contact-row">
+              <span class="mono muted">LOCATION</span>
+              <span>Salem, Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Quick Message Draft</h3>
+          <p class="muted small">Composes a ready-to-send email in your default mail client.</p>
+          <label>
+            <span>Your Name</span>
+            <input type="text" id="senderName" placeholder="Recruiter / Collaborator Name" required />
+          </label>
+          <label>
+            <span>Subject</span>
+            <input type="text" id="mailSubject" placeholder="SWE / ML Intern Opportunity" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea id="mailBody" rows="3" placeholder="Hi Prawin, I came across your portfolio..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary full-width">Open in Mail Client</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Ambient Hint (no slide-deck pagination) -->
+  <button type="button" class="ambient-cue" id="ambientCue" aria-label="Move to next section">
+    <span class="cue-dot"></span>
+    <span id="ambientCueText">Click anywhere to continue → Kappan AI</span>
+  </button>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <span class="badge" id="modalType"></span>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Close modal">×</button>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p class="muted" id="modalSubtitle"></p>
+      <div class="modal-tech" id="modalTech"></div>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal -->
+  <div class="modal-backdrop" id="cmdModal" hidden role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+    <div class="cmd-card">
+      <div class="cmd-input-wrap">
+        <span class="mono muted">&gt;</span>
+        <input type="text" id="cmdInput" placeholder="Type a command or section (e.g. projects, kappan, theme, copy)..." autocomplete="off" />
+        <span class="mono muted small">ESC</span>
+      </div>
+      <ul class="cmd-list" id="cmdList"></ul>
+    </div>
+  </div>
+
+  <!-- Social Link Config Modal -->
+  <div class="modal-backdrop" id="socialModal" hidden role="dialog" aria-modal="true" aria-labelledby="socialModalTitle">
+    <div class="modal-card small-modal">
+      <div class="modal-top">
+        <span class="badge" id="socialModalBadge">PROFILE LINK</span>
+        <button type="button" class="icon-btn" id="closeSocialModalBtn" aria-label="Close">×</button>
+      </div>
+      <h3 id="socialModalTitle">Connect Profile URL</h3>
+      <p class="muted small" id="socialModalDesc">
+        The resume PDF displayed a link label without the underlying URL. Paste your profile URL below to save it locally in this browser (or set it permanently in <code>data.js</code>).
+      </p>
+      <form id="socialUrlForm" class="social-form">
+        <input type="url" id="socialUrlInput" placeholder="https://..." required />
+        <div class="social-form-actions">
+          <button type="submit" class="btn btn-primary">Save &amp; Open</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
